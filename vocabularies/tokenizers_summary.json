@@ -1,0 +1,245 @@
+{
+  "seed": 42,
+  "recurrent_vocabularies": {
+    "raw": {
+      "metadata": {
+        "variant": "raw",
+        "fit_split": "train",
+        "min_freq": 2,
+        "max_size": 30000,
+        "vocab_size": 30000,
+        "special_tokens": {
+          "<PAD>": 0,
+          "<UNK>": 1
+        },
+        "total_train_tokens": 5998876,
+        "unique_train_tokens": 70142,
+        "tokens_meeting_min_freq": 44389,
+        "train_token_coverage_pct": 99.015
+      },
+      "train_stats": {
+        "num_docs": 33428,
+        "empty_docs": 0,
+        "total_tokens": 5998876,
+        "oov_tokens": 59118,
+        "oov_rate_pct": 0.985,
+        "mean_len": 179.46,
+        "p50_len": 166,
+        "p90_len": 302,
+        "p95_len": 371,
+        "p99_len": 687,
+        "max_len": 8136,
+        "truncated_at_256_pct": 17.79
+      },
+      "validation_stats": {
+        "num_docs": 4782,
+        "empty_docs": 0,
+        "total_tokens": 859591,
+        "oov_tokens": 13476,
+        "oov_rate_pct": 1.568,
+        "mean_len": 179.76,
+        "p50_len": 167,
+        "p90_len": 302,
+        "p95_len": 384,
+        "p99_len": 696,
+        "max_len": 2047,
+        "truncated_at_256_pct": 18.01
+      }
+    },
+    "preprocessed": {
+      "metadata": {
+        "variant": "preprocessed",
+        "fit_split": "train",
+        "min_freq": 2,
+        "max_size": 30000,
+        "vocab_size": 28447,
+        "special_tokens": {
+          "<PAD>": 0,
+          "<UNK>": 1
+        },
+        "total_train_tokens": 2699419,
+        "unique_train_tokens": 45015,
+        "tokens_meeting_min_freq": 28445,
+        "train_token_coverage_pct": 99.386
+      },
+      "train_stats": {
+        "num_docs": 33428,
+        "empty_docs": 0,
+        "total_tokens": 2699419,
+        "oov_tokens": 16570,
+        "oov_rate_pct": 0.614,
+        "mean_len": 80.75,
+        "p50_len": 75,
+        "p90_len": 138,
+        "p95_len": 168,
+        "p99_len": 302,
+        "max_len": 3317,
+        "truncated_at_256_pct": 1.55
+      },
+      "validation_stats": {
+        "num_docs": 4782,
+        "empty_docs": 0,
+        "total_tokens": 386374,
+        "oov_tokens": 6145,
+        "oov_rate_pct": 1.59,
+        "mean_len": 80.8,
+        "p50_len": 75,
+        "p90_len": 138,
+        "p95_len": 172,
+        "p99_len": 297,
+        "max_len": 827,
+        "truncated_at_256_pct": 1.74
+      }
+    }
+  },
+  "transformer_tokenizers": {
+    "bert": {
+      "model_name": "bert-base-uncased",
+      "vocab_size": 30522,
+      "model_max_length": 512,
+      "pad_token": "[PAD]",
+      "pad_token_id": 0,
+      "cls_token": "[CLS]",
+      "cls_token_id": 101,
+      "sep_token": "[SEP]",
+      "sep_token_id": 102,
+      "variants": {
+        "raw": {
+          "train_stats": {
+            "num_docs": 33428,
+            "mean_subword_len": 191.86,
+            "p50_len": 178,
+            "p90_len": 321,
+            "p95_len": 397,
+            "p99_len": 730,
+            "max_len": 8753,
+            "truncated_at_256_pct": 21.97,
+            "truncated_at_384_pct": 5.46,
+            "truncated_at_512_pct": 2.46
+          },
+          "validation_stats": {
+            "num_docs": 4782,
+            "mean_subword_len": 192.17,
+            "p50_len": 177,
+            "p90_len": 323,
+            "p95_len": 410,
+            "p99_len": 729,
+            "max_len": 2160,
+            "truncated_at_256_pct": 22.17,
+            "truncated_at_384_pct": 5.94,
+            "truncated_at_512_pct": 2.7
+          }
+        },
+        "preprocessed": {
+          "train_stats": {
+            "num_docs": 33428,
+            "mean_subword_len": 89.88,
+            "p50_len": 82,
+            "p90_len": 153,
+            "p95_len": 187,
+            "p99_len": 339,
+            "max_len": 3734,
+            "truncated_at_256_pct": 2.05,
+            "truncated_at_384_pct": 0.65,
+            "truncated_at_512_pct": 0.26
+          },
+          "validation_stats": {
+            "num_docs": 4782,
+            "mean_subword_len": 89.95,
+            "p50_len": 83,
+            "p90_len": 152,
+            "p95_len": 191,
+            "p99_len": 328,
+            "max_len": 910,
+            "truncated_at_256_pct": 2.28,
+            "truncated_at_384_pct": 0.65,
+            "truncated_at_512_pct": 0.33
+          }
+        }
+      }
+    },
+    "roberta": {
+      "model_name": "roberta-base",
+      "vocab_size": 50265,
+      "model_max_length": 512,
+      "pad_token": "<pad>",
+      "pad_token_id": 1,
+      "cls_token": "<s>",
+      "cls_token_id": 0,
+      "sep_token": "</s>",
+      "sep_token_id": 2,
+      "variants": {
+        "raw": {
+          "train_stats": {
+            "num_docs": 33428,
+            "mean_subword_len": 190.35,
+            "p50_len": 177,
+            "p90_len": 318,
+            "p95_len": 393,
+            "p99_len": 714,
+            "max_len": 8463,
+            "truncated_at_256_pct": 21.58,
+            "truncated_at_384_pct": 5.31,
+            "truncated_at_512_pct": 2.43
+          },
+          "validation_stats": {
+            "num_docs": 4782,
+            "mean_subword_len": 190.74,
+            "p50_len": 178,
+            "p90_len": 320,
+            "p95_len": 407,
+            "p99_len": 728,
+            "max_len": 2123,
+            "truncated_at_256_pct": 22.0,
+            "truncated_at_384_pct": 5.96,
+            "truncated_at_512_pct": 2.66
+          }
+        },
+        "preprocessed": {
+          "train_stats": {
+            "num_docs": 33428,
+            "mean_subword_len": 89.35,
+            "p50_len": 82,
+            "p90_len": 151,
+            "p95_len": 185,
+            "p99_len": 336,
+            "max_len": 3593,
+            "truncated_at_256_pct": 2.08,
+            "truncated_at_384_pct": 0.66,
+            "truncated_at_512_pct": 0.27
+          },
+          "validation_stats": {
+            "num_docs": 4782,
+            "mean_subword_len": 89.43,
+            "p50_len": 83,
+            "p90_len": 152,
+            "p95_len": 188,
+            "p99_len": 325,
+            "max_len": 889,
+            "truncated_at_256_pct": 2.32,
+            "truncated_at_384_pct": 0.61,
+            "truncated_at_512_pct": 0.36
+          }
+        }
+      }
+    }
+  },
+  "isolation_audit": {
+    "vocab_raw_train_only_audit": {
+      "passed": true,
+      "vocab_size": 30000,
+      "test_only_tokens_in_vocab": 0,
+      "tokens_below_min_freq_in_vocab": 0,
+      "val_only_tokens_in_vocab": 0
+    },
+    "vocab_preprocessed_train_only_audit": {
+      "passed": true,
+      "vocab_size": 28447,
+      "test_only_tokens_in_vocab": 0,
+      "tokens_below_min_freq_in_vocab": 0,
+      "val_only_tokens_in_vocab": 0
+    },
+    "split_ids_exact_match": true,
+    "default_loader_excludes_test": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "seed": 42,
+  "load_stats": {
+    "dataset_repo": "Hello-SimpleAI/HC3",
+    "dataset_file": "all.jsonl",
+    "total_raw_questions": 24322,
+    "eligible_questions": 23865,
+    "skipped_questions": 457,
+    "skip_reasons": {
+      "missing_ai_answer": 457
+    },
+    "total_samples": 47730,
+    "human_samples": 23865,
+    "ai_samples": 23865
+  },
+  "duplicate_stats": {
+    "unique_question_ids": 23865,
+    "unique_duplicate_groups": 22205,
+    "multi_question_groups": 1569,
+    "questions_in_duplicate_groups": 3229,
+    "max_group_size_questions": 21,
+    "cross_source_groups": 4,
+    "exact_duplicate_question_rows": 1056,
+    "normalized_duplicate_question_rows": 1062,
+    "exact_duplicate_answer_rows": 4245,
+    "normalized_duplicate_answer_rows": 4246
+  },
+  "split_summary": {
+    "seed": 42,
+    "splits": {
+      "train": {
+        "questions": 16714,
+        "question_pct": 70.04,
+        "samples": 33428,
+        "sample_pct": 70.04,
+        "human_samples": 16714,
+        "ai_samples": 16714,
+        "source_question_counts": {
+          "finance": 2761,
+          "medicine": 879,
+          "open_qa": 830,
+          "reddit_eli5": 11654,
+          "wiki_csai": 590
+        }
+      },
+      "validation": {
+        "questions": 2391,
+        "question_pct": 10.02,
+        "samples": 4782,
+        "sample_pct": 10.02,
+        "human_samples": 2391,
+        "ai_samples": 2391,
+        "source_question_counts": {
+          "finance": 394,
+          "medicine": 123,
+          "open_qa": 120,
+          "reddit_eli5": 1669,
+          "wiki_csai": 85
+        }
+      },
+      "test": {
+        "questions": 4760,
+        "question_pct": 19.95,
+        "samples": 9520,
+        "sample_pct": 19.95,
+        "human_samples": 4760,
+        "ai_samples": 4760,
+        "source_question_counts": {
+          "finance": 778,
+          "medicine": 244,
+          "open_qa": 237,
+          "reddit_eli5": 3334,
+          "wiki_csai": 167
+        }
+      }
+    }
+  },
+  "verification": {
+    "passed": true,
+    "cross_split_overlaps": {
+      "train_vs_validation": {
+        "question_id": 0,
+        "group_id": 0,
+        "exact_question": 0,
+        "norm_question": 0,
+        "exact_answer": 0,
+        "norm_answer": 0
+      },
+      "train_vs_test": {
+        "question_id": 0,
+        "group_id": 0,
+        "exact_question": 0,
+        "norm_question": 0,
+        "exact_answer": 0,
+        "norm_answer": 0
+      },
+      "validation_vs_test": {
+        "question_id": 0,
+        "group_id": 0,
+        "exact_question": 0,
+        "norm_question": 0,
+        "exact_answer": 0,
+        "norm_answer": 0
+      }
+    }
+  }
+}
