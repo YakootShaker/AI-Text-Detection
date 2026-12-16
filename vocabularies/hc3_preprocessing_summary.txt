@@ -1,0 +1,34 @@
+HC3 Human-vs-ChatGPT Data Preprocessing Summary
+=======================================================
+Input file: /kaggle/working/data/hc3_dataset_processed.csv
+Output rows: 47,730
+Question pairs: 23,865
+Human samples (0): 23,865
+ChatGPT samples (1): 23,865
+Original source split metadata: ['all']
+
+Model split distribution (question pairs):
+model_split
+train         19091
+validation     2387
+test           2387
+
+Class distribution by model split:
+label_name   Human  ChatGPT
+model_split                
+train        19091    19091
+validation    2387     2387
+test          2387     2387
+
+Cleaning operations:
+- HTML entities decoded.
+- Unicode normalized with NFKC.
+- HTML tags removed.
+- URLs replaced with URL.
+- Email addresses replaced with EMAIL.
+- Control characters removed and whitespace normalized.
+- Capitalization, punctuation, numbers, contractions, and stopwords preserved.
+- No stemming, lemmatization, or automatic duplicate removal.
+
+Validation: PASSED
+Question pairs were grouped before splitting to prevent question-level leakage.
