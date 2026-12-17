@@ -1,0 +1,1286 @@
+{
+  "architecture": "RoBERTa",
+  "model_name": "roberta-base",
+  "seed": 42,
+  "selection_split": "validation",
+  "best_raw_run": "roberta_raw_ft2_deep_lr2e-5_d0.2",
+  "best_raw_checkpoint": "checkpoints\\roberta\\best_roberta_raw.pt",
+  "best_preprocessed_run": "roberta_pre_ft2_deep_lr5e-5_d0.2",
+  "best_preprocessed_checkpoint": "checkpoints\\roberta\\best_roberta_preprocessed.pt",
+  "runs": [
+    {
+      "config": {
+        "run_name": "roberta_raw_frozen_deep_lr5e-4_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "raw",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.14277,
+          "train_acc": 0.94098,
+          "val_loss": 0.03139,
+          "val_acc": 0.99059,
+          "epoch_time_sec": 1.51
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.0249,
+          "train_acc": 0.99177,
+          "val_loss": 0.02656,
+          "val_acc": 0.99164,
+          "epoch_time_sec": 1.12
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.02105,
+          "train_acc": 0.99261,
+          "val_loss": 0.01688,
+          "val_acc": 0.99352,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.018,
+          "train_acc": 0.99378,
+          "val_loss": 0.01972,
+          "val_acc": 0.99289,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.01674,
+          "train_acc": 0.9945,
+          "val_loss": 0.0219,
+          "val_acc": 0.99268,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.01403,
+          "train_acc": 0.995,
+          "val_loss": 0.01504,
+          "val_acc": 0.99498,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.01375,
+          "train_acc": 0.99503,
+          "val_loss": 0.01343,
+          "val_acc": 0.99477,
+          "epoch_time_sec": 1.13
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01266,
+          "train_acc": 0.9956,
+          "val_loss": 0.01291,
+          "val_acc": 0.99519,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.01229,
+          "train_acc": 0.99575,
+          "val_loss": 0.01828,
+          "val_acc": 0.9931,
+          "epoch_time_sec": 1.11
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.01126,
+          "train_acc": 0.9962,
+          "val_loss": 0.01378,
+          "val_acc": 0.99624,
+          "epoch_time_sec": 1.12
+        }
+      ],
+      "best_epoch": 10,
+      "best_val_acc": 0.99624,
+      "best_val_loss": 0.01378,
+      "total_train_time_sec": 11.95,
+      "feature_extract_time_sec": 186.71,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_raw_frozen_deep_lr5e-4_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_raw_frozen_deep_lr1e-3_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "raw",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.10542,
+          "train_acc": 0.9568,
+          "val_loss": 0.02528,
+          "val_acc": 0.99226,
+          "epoch_time_sec": 1.05
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.02405,
+          "train_acc": 0.99174,
+          "val_loss": 0.03512,
+          "val_acc": 0.98683,
+          "epoch_time_sec": 1.09
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.01956,
+          "train_acc": 0.99294,
+          "val_loss": 0.01576,
+          "val_acc": 0.99414,
+          "epoch_time_sec": 1.13
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.01704,
+          "train_acc": 0.9939,
+          "val_loss": 0.02069,
+          "val_acc": 0.9931,
+          "epoch_time_sec": 1.1
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.01635,
+          "train_acc": 0.99456,
+          "val_loss": 0.03256,
+          "val_acc": 0.99059,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.01368,
+          "train_acc": 0.99527,
+          "val_loss": 0.0201,
+          "val_acc": 0.99331,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.01449,
+          "train_acc": 0.99468,
+          "val_loss": 0.01213,
+          "val_acc": 0.9954,
+          "epoch_time_sec": 1.2
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01371,
+          "train_acc": 0.99518,
+          "val_loss": 0.0126,
+          "val_acc": 0.99561,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.01464,
+          "train_acc": 0.99506,
+          "val_loss": 0.01465,
+          "val_acc": 0.99603,
+          "epoch_time_sec": 1.18
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.0104,
+          "train_acc": 0.99659,
+          "val_loss": 0.01291,
+          "val_acc": 0.99519,
+          "epoch_time_sec": 1.23
+        }
+      ],
+      "best_epoch": 9,
+      "best_val_acc": 0.99603,
+      "best_val_loss": 0.01465,
+      "total_train_time_sec": 11.62,
+      "feature_extract_time_sec": 186.71,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_raw_frozen_deep_lr1e-3_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_raw_frozen_deep_lr2e-3_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "raw",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.08392,
+          "train_acc": 0.96626,
+          "val_loss": 0.0198,
+          "val_acc": 0.99394,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.02262,
+          "train_acc": 0.99255,
+          "val_loss": 0.0236,
+          "val_acc": 0.99184,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.02075,
+          "train_acc": 0.99234,
+          "val_loss": 0.01546,
+          "val_acc": 0.99456,
+          "epoch_time_sec": 1.16
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.01832,
+          "train_acc": 0.99381,
+          "val_loss": 0.03117,
+          "val_acc": 0.98892,
+          "epoch_time_sec": 1.12
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.01778,
+          "train_acc": 0.99402,
+          "val_loss": 0.02687,
+          "val_acc": 0.99101,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.01689,
+          "train_acc": 0.99393,
+          "val_loss": 0.01379,
+          "val_acc": 0.99519,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.01274,
+          "train_acc": 0.99548,
+          "val_loss": 0.01671,
+          "val_acc": 0.99268,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01564,
+          "train_acc": 0.99506,
+          "val_loss": 0.02447,
+          "val_acc": 0.99184,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.01649,
+          "train_acc": 0.99441,
+          "val_loss": 0.01362,
+          "val_acc": 0.99603,
+          "epoch_time_sec": 1.18
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.01022,
+          "train_acc": 0.99647,
+          "val_loss": 0.01437,
+          "val_acc": 0.99603,
+          "epoch_time_sec": 1.2
+        }
+      ],
+      "best_epoch": 9,
+      "best_val_acc": 0.99603,
+      "best_val_loss": 0.01362,
+      "total_train_time_sec": 11.73,
+      "feature_extract_time_sec": 186.71,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_raw_frozen_deep_lr2e-3_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_raw_frozen_deep_lr5e-4_d0.4",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "raw",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.4,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.16923,
+          "train_acc": 0.9259,
+          "val_loss": 0.03079,
+          "val_acc": 0.98808,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.03201,
+          "train_acc": 0.98926,
+          "val_loss": 0.0224,
+          "val_acc": 0.99373,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.02166,
+          "train_acc": 0.99246,
+          "val_loss": 0.01687,
+          "val_acc": 0.99414,
+          "epoch_time_sec": 1.16
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.02185,
+          "train_acc": 0.9924,
+          "val_loss": 0.01657,
+          "val_acc": 0.99435,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.0207,
+          "train_acc": 0.99306,
+          "val_loss": 0.01789,
+          "val_acc": 0.99373,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.01617,
+          "train_acc": 0.99482,
+          "val_loss": 0.01424,
+          "val_acc": 0.99519,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.01583,
+          "train_acc": 0.99456,
+          "val_loss": 0.01404,
+          "val_acc": 0.99456,
+          "epoch_time_sec": 1.11
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01362,
+          "train_acc": 0.99572,
+          "val_loss": 0.0133,
+          "val_acc": 0.99498,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.014,
+          "train_acc": 0.99515,
+          "val_loss": 0.03108,
+          "val_acc": 0.98892,
+          "epoch_time_sec": 1.12
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.01317,
+          "train_acc": 0.99557,
+          "val_loss": 0.02094,
+          "val_acc": 0.99331,
+          "epoch_time_sec": 1.15
+        }
+      ],
+      "best_epoch": 6,
+      "best_val_acc": 0.99519,
+      "best_val_loss": 0.01424,
+      "total_train_time_sec": 11.57,
+      "feature_extract_time_sec": 186.71,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_raw_frozen_deep_lr5e-4_d0.4\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_raw_frozen_compact_lr5e-4_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "raw",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "compact_alt",
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 197121,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.24683,
+          "train_acc": 0.91358,
+          "val_loss": 0.09696,
+          "val_acc": 0.97051,
+          "epoch_time_sec": 0.8
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.06822,
+          "train_acc": 0.97825,
+          "val_loss": 0.04801,
+          "val_acc": 0.98453,
+          "epoch_time_sec": 0.8
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.04016,
+          "train_acc": 0.98759,
+          "val_loss": 0.03349,
+          "val_acc": 0.9908,
+          "epoch_time_sec": 0.9
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.02957,
+          "train_acc": 0.99097,
+          "val_loss": 0.03105,
+          "val_acc": 0.98934,
+          "epoch_time_sec": 0.96
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.02483,
+          "train_acc": 0.99273,
+          "val_loss": 0.02409,
+          "val_acc": 0.99226,
+          "epoch_time_sec": 0.91
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.02105,
+          "train_acc": 0.99333,
+          "val_loss": 0.0211,
+          "val_acc": 0.9931,
+          "epoch_time_sec": 0.82
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.01849,
+          "train_acc": 0.99429,
+          "val_loss": 0.01968,
+          "val_acc": 0.99352,
+          "epoch_time_sec": 0.75
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01685,
+          "train_acc": 0.99506,
+          "val_loss": 0.01918,
+          "val_acc": 0.99352,
+          "epoch_time_sec": 0.82
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.01544,
+          "train_acc": 0.99524,
+          "val_loss": 0.01792,
+          "val_acc": 0.99414,
+          "epoch_time_sec": 0.82
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.01492,
+          "train_acc": 0.99524,
+          "val_loss": 0.01866,
+          "val_acc": 0.9931,
+          "epoch_time_sec": 0.92
+        }
+      ],
+      "best_epoch": 9,
+      "best_val_acc": 0.99414,
+      "best_val_loss": 0.01792,
+      "total_train_time_sec": 8.7,
+      "feature_extract_time_sec": 186.71,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_raw_frozen_compact_lr5e-4_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_pre_frozen_deep_lr5e-4_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "preprocessed",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.32045,
+          "train_acc": 0.85428,
+          "val_loss": 0.18885,
+          "val_acc": 0.93141,
+          "epoch_time_sec": 1.12
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.17168,
+          "train_acc": 0.93538,
+          "val_loss": 0.17832,
+          "val_acc": 0.93183,
+          "epoch_time_sec": 1.05
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.15464,
+          "train_acc": 0.94125,
+          "val_loss": 0.14991,
+          "val_acc": 0.945,
+          "epoch_time_sec": 1.07
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.14091,
+          "train_acc": 0.94514,
+          "val_loss": 0.13952,
+          "val_acc": 0.94751,
+          "epoch_time_sec": 1.12
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.13092,
+          "train_acc": 0.95043,
+          "val_loss": 0.13968,
+          "val_acc": 0.94647,
+          "epoch_time_sec": 1.09
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.12565,
+          "train_acc": 0.95124,
+          "val_loss": 0.15252,
+          "val_acc": 0.9404,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.12182,
+          "train_acc": 0.95318,
+          "val_loss": 0.12373,
+          "val_acc": 0.95211,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.10977,
+          "train_acc": 0.95737,
+          "val_loss": 0.11879,
+          "val_acc": 0.95295,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.10734,
+          "train_acc": 0.95967,
+          "val_loss": 0.1235,
+          "val_acc": 0.95274,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.10185,
+          "train_acc": 0.96108,
+          "val_loss": 0.12016,
+          "val_acc": 0.95588,
+          "epoch_time_sec": 1.15
+        }
+      ],
+      "best_epoch": 10,
+      "best_val_acc": 0.95588,
+      "best_val_loss": 0.12016,
+      "total_train_time_sec": 11.45,
+      "feature_extract_time_sec": 173.7,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_pre_frozen_deep_lr5e-4_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_pre_frozen_deep_lr1e-3_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "preprocessed",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.27815,
+          "train_acc": 0.87496,
+          "val_loss": 0.17431,
+          "val_acc": 0.93517,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.1608,
+          "train_acc": 0.93861,
+          "val_loss": 0.16931,
+          "val_acc": 0.93455,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.15176,
+          "train_acc": 0.94143,
+          "val_loss": 0.16225,
+          "val_acc": 0.93726,
+          "epoch_time_sec": 1.13
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.1363,
+          "train_acc": 0.9481,
+          "val_loss": 0.14616,
+          "val_acc": 0.9381,
+          "epoch_time_sec": 1.16
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.12901,
+          "train_acc": 0.95055,
+          "val_loss": 0.13793,
+          "val_acc": 0.94814,
+          "epoch_time_sec": 1.13
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.12541,
+          "train_acc": 0.95208,
+          "val_loss": 0.13816,
+          "val_acc": 0.94542,
+          "epoch_time_sec": 1.13
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.11726,
+          "train_acc": 0.95546,
+          "val_loss": 0.12128,
+          "val_acc": 0.95169,
+          "epoch_time_sec": 1.16
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.11104,
+          "train_acc": 0.95719,
+          "val_loss": 0.11598,
+          "val_acc": 0.95839,
+          "epoch_time_sec": 1.12
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.10756,
+          "train_acc": 0.95976,
+          "val_loss": 0.12803,
+          "val_acc": 0.95128,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.10299,
+          "train_acc": 0.96099,
+          "val_loss": 0.11238,
+          "val_acc": 0.96027,
+          "epoch_time_sec": 1.13
+        }
+      ],
+      "best_epoch": 10,
+      "best_val_acc": 0.96027,
+      "best_val_loss": 0.11238,
+      "total_train_time_sec": 11.68,
+      "feature_extract_time_sec": 173.7,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_pre_frozen_deep_lr1e-3_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_pre_frozen_deep_lr2e-3_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "preprocessed",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.26014,
+          "train_acc": 0.88507,
+          "val_loss": 0.16597,
+          "val_acc": 0.9358,
+          "epoch_time_sec": 1.12
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.15932,
+          "train_acc": 0.93849,
+          "val_loss": 0.15066,
+          "val_acc": 0.94375,
+          "epoch_time_sec": 1.13
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.14955,
+          "train_acc": 0.94208,
+          "val_loss": 0.16915,
+          "val_acc": 0.93246,
+          "epoch_time_sec": 1.15
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.1343,
+          "train_acc": 0.94971,
+          "val_loss": 0.13507,
+          "val_acc": 0.94772,
+          "epoch_time_sec": 1.19
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.13417,
+          "train_acc": 0.94944,
+          "val_loss": 0.13212,
+          "val_acc": 0.94939,
+          "epoch_time_sec": 1.2
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.12848,
+          "train_acc": 0.95076,
+          "val_loss": 0.14778,
+          "val_acc": 0.94877,
+          "epoch_time_sec": 1.16
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.12201,
+          "train_acc": 0.95327,
+          "val_loss": 0.11957,
+          "val_acc": 0.95107,
+          "epoch_time_sec": 1.23
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.11463,
+          "train_acc": 0.95698,
+          "val_loss": 0.12997,
+          "val_acc": 0.95253,
+          "epoch_time_sec": 1.13
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.11198,
+          "train_acc": 0.95842,
+          "val_loss": 0.11663,
+          "val_acc": 0.95713,
+          "epoch_time_sec": 1.14
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.10638,
+          "train_acc": 0.96051,
+          "val_loss": 0.13347,
+          "val_acc": 0.95253,
+          "epoch_time_sec": 1.15
+        }
+      ],
+      "best_epoch": 9,
+      "best_val_acc": 0.95713,
+      "best_val_loss": 0.11663,
+      "total_train_time_sec": 11.83,
+      "feature_extract_time_sec": 173.7,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_pre_frozen_deep_lr2e-3_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_pre_frozen_deep_lr1e-3_d0.4",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "preprocessed",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "deep_required",
+        "dropout": 0.4,
+        "lr": 0.001,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 566273,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.31557,
+          "train_acc": 0.85297,
+          "val_loss": 0.18952,
+          "val_acc": 0.92911,
+          "epoch_time_sec": 1.11
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.17006,
+          "train_acc": 0.93661,
+          "val_loss": 0.15415,
+          "val_acc": 0.94312,
+          "epoch_time_sec": 1.19
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.16076,
+          "train_acc": 0.93921,
+          "val_loss": 0.14876,
+          "val_acc": 0.94333,
+          "epoch_time_sec": 1.17
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.1481,
+          "train_acc": 0.94313,
+          "val_loss": 0.14374,
+          "val_acc": 0.94542,
+          "epoch_time_sec": 1.24
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.14431,
+          "train_acc": 0.94454,
+          "val_loss": 0.15344,
+          "val_acc": 0.94124,
+          "epoch_time_sec": 1.24
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.13752,
+          "train_acc": 0.94783,
+          "val_loss": 0.14408,
+          "val_acc": 0.94626,
+          "epoch_time_sec": 1.21
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.13633,
+          "train_acc": 0.94774,
+          "val_loss": 0.12403,
+          "val_acc": 0.95316,
+          "epoch_time_sec": 1.32
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.12828,
+          "train_acc": 0.95166,
+          "val_loss": 0.12946,
+          "val_acc": 0.94981,
+          "epoch_time_sec": 1.45
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.13154,
+          "train_acc": 0.9507,
+          "val_loss": 0.12296,
+          "val_acc": 0.95002,
+          "epoch_time_sec": 1.32
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.12258,
+          "train_acc": 0.95495,
+          "val_loss": 0.11757,
+          "val_acc": 0.95671,
+          "epoch_time_sec": 1.13
+        }
+      ],
+      "best_epoch": 10,
+      "best_val_acc": 0.95671,
+      "best_val_loss": 0.11757,
+      "total_train_time_sec": 12.6,
+      "feature_extract_time_sec": 173.7,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_pre_frozen_deep_lr1e-3_d0.4\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_pre_frozen_compact_lr1e-3_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "preprocessed",
+        "mode": "frozen",
+        "unfreeze_last_n": 0,
+        "head_type": "compact_alt",
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 128,
+        "max_length": 256,
+        "epochs": 10,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 197121,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.33051,
+          "train_acc": 0.8749,
+          "val_loss": 0.21126,
+          "val_acc": 0.92388,
+          "epoch_time_sec": 0.81
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.18759,
+          "train_acc": 0.92773,
+          "val_loss": 0.18734,
+          "val_acc": 0.93413,
+          "epoch_time_sec": 0.78
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.16534,
+          "train_acc": 0.93685,
+          "val_loss": 0.16917,
+          "val_acc": 0.93852,
+          "epoch_time_sec": 0.9
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.15301,
+          "train_acc": 0.93984,
+          "val_loss": 0.16282,
+          "val_acc": 0.9381,
+          "epoch_time_sec": 0.94
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.14419,
+          "train_acc": 0.944,
+          "val_loss": 0.15453,
+          "val_acc": 0.94375,
+          "epoch_time_sec": 0.93
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.13823,
+          "train_acc": 0.94546,
+          "val_loss": 0.15236,
+          "val_acc": 0.94145,
+          "epoch_time_sec": 0.79
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.13306,
+          "train_acc": 0.9469,
+          "val_loss": 0.14531,
+          "val_acc": 0.94751,
+          "epoch_time_sec": 0.76
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.12747,
+          "train_acc": 0.94977,
+          "val_loss": 0.14052,
+          "val_acc": 0.94668,
+          "epoch_time_sec": 0.93
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.12549,
+          "train_acc": 0.95166,
+          "val_loss": 0.13702,
+          "val_acc": 0.94898,
+          "epoch_time_sec": 0.91
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.11783,
+          "train_acc": 0.9551,
+          "val_loss": 0.13339,
+          "val_acc": 0.95002,
+          "epoch_time_sec": 0.84
+        }
+      ],
+      "best_epoch": 10,
+      "best_val_acc": 0.95002,
+      "best_val_loss": 0.13339,
+      "total_train_time_sec": 8.77,
+      "feature_extract_time_sec": 173.7,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_pre_frozen_compact_lr1e-3_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_raw_ft2_deep_lr2e-5_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "raw",
+        "mode": "finetune_last_2",
+        "unfreeze_last_n": 2,
+        "init_head_ckpt": "checkpoints\\roberta\\roberta_raw_frozen_deep_lr5e-4_d0.2\\best.pt",
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 2e-05,
+        "batch_size": 32,
+        "max_length": 256,
+        "epochs": 3,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 14742017,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.05374,
+          "train_acc": 0.99123,
+          "val_loss": 0.17315,
+          "val_acc": 0.98223,
+          "epoch_time_sec": 290.08
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.02259,
+          "train_acc": 0.99659,
+          "val_loss": 0.01939,
+          "val_acc": 0.99728,
+          "epoch_time_sec": 290.36
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0111,
+          "train_acc": 0.99821,
+          "val_loss": 0.11618,
+          "val_acc": 0.99205,
+          "epoch_time_sec": 292.17
+        }
+      ],
+      "best_epoch": 2,
+      "best_val_acc": 0.99728,
+      "best_val_loss": 0.01939,
+      "total_train_time_sec": 872.93,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_raw_ft2_deep_lr2e-5_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_raw_ft2_deep_lr5e-5_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "raw",
+        "mode": "finetune_last_2",
+        "unfreeze_last_n": 2,
+        "init_head_ckpt": "checkpoints\\roberta\\roberta_raw_frozen_deep_lr5e-4_d0.2\\best.pt",
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 5e-05,
+        "batch_size": 32,
+        "max_length": 256,
+        "epochs": 3,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 14742017,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.10446,
+          "train_acc": 0.98911,
+          "val_loss": 0.0994,
+          "val_acc": 0.9908,
+          "epoch_time_sec": 290.33
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.02259,
+          "train_acc": 0.99746,
+          "val_loss": 0.07857,
+          "val_acc": 0.9954,
+          "epoch_time_sec": 307.64
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.00869,
+          "train_acc": 0.99874,
+          "val_loss": 0.0698,
+          "val_acc": 0.99624,
+          "epoch_time_sec": 301.47
+        }
+      ],
+      "best_epoch": 3,
+      "best_val_acc": 0.99624,
+      "best_val_loss": 0.0698,
+      "total_train_time_sec": 899.81,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_raw_ft2_deep_lr5e-5_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_pre_ft2_deep_lr2e-5_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "preprocessed",
+        "mode": "finetune_last_2",
+        "unfreeze_last_n": 2,
+        "init_head_ckpt": "checkpoints\\roberta\\roberta_pre_frozen_deep_lr1e-3_d0.2\\best.pt",
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 2e-05,
+        "batch_size": 32,
+        "max_length": 256,
+        "epochs": 3,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 14742017,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.19754,
+          "train_acc": 0.94056,
+          "val_loss": 0.11079,
+          "val_acc": 0.96529,
+          "epoch_time_sec": 277.88
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.13701,
+          "train_acc": 0.96479,
+          "val_loss": 0.1009,
+          "val_acc": 0.9724,
+          "epoch_time_sec": 293.32
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.11673,
+          "train_acc": 0.96901,
+          "val_loss": 0.12398,
+          "val_acc": 0.97135,
+          "epoch_time_sec": 283.89
+        }
+      ],
+      "best_epoch": 2,
+      "best_val_acc": 0.9724,
+      "best_val_loss": 0.1009,
+      "total_train_time_sec": 855.4,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_pre_ft2_deep_lr2e-5_d0.2\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "roberta_pre_ft2_deep_lr5e-5_d0.2",
+        "architecture": "RoBERTa",
+        "model_name": "roberta-base",
+        "variant": "preprocessed",
+        "mode": "finetune_last_2",
+        "unfreeze_last_n": 2,
+        "init_head_ckpt": "checkpoints\\roberta\\roberta_pre_frozen_deep_lr1e-3_d0.2\\best.pt",
+        "head_type": "deep_required",
+        "dropout": 0.2,
+        "lr": 5e-05,
+        "batch_size": 32,
+        "max_length": 256,
+        "epochs": 3,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "trainable_params": 14742017,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.25403,
+          "train_acc": 0.93658,
+          "val_loss": 0.23526,
+          "val_acc": 0.94793,
+          "epoch_time_sec": 281.1
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.11274,
+          "train_acc": 0.97003,
+          "val_loss": 0.12497,
+          "val_acc": 0.97093,
+          "epoch_time_sec": 286.16
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.09627,
+          "train_acc": 0.97481,
+          "val_loss": 0.11752,
+          "val_acc": 0.97323,
+          "epoch_time_sec": 283.15
+        }
+      ],
+      "best_epoch": 3,
+      "best_val_acc": 0.97323,
+      "best_val_loss": 0.11752,
+      "total_train_time_sec": 850.82,
+      "best_checkpoint": "checkpoints\\roberta\\roberta_pre_ft2_deep_lr5e-5_d0.2\\best.pt"
+    }
+  ]
+}

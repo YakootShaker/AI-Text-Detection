@@ -1,0 +1,981 @@
+{
+  "architecture": "RNN",
+  "seed": 42,
+  "selection_split": "validation",
+  "best_raw_run": "rnn_raw_lr1e-3_h128_d0.3",
+  "best_raw_checkpoint": "checkpoints\\rnn\\best_rnn_raw.pt",
+  "best_preprocessed_run": "rnn_pre_lr1e-3_h128_d0.3",
+  "best_preprocessed_checkpoint": "checkpoints\\rnn\\best_rnn_preprocessed.pt",
+  "runs": [
+    {
+      "config": {
+        "run_name": "rnn_raw_lr5e-4_h128_d0.3",
+        "architecture": "RNN",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 4005121
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.34207,
+          "train_acc": 0.86081,
+          "val_loss": 0.42894,
+          "val_acc": 0.85717,
+          "epoch_time_sec": 4.67
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.20984,
+          "train_acc": 0.92049,
+          "val_loss": 0.19044,
+          "val_acc": 0.92555,
+          "epoch_time_sec": 4.22
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.16914,
+          "train_acc": 0.93667,
+          "val_loss": 0.23477,
+          "val_acc": 0.90862,
+          "epoch_time_sec": 4.33
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.14415,
+          "train_acc": 0.94603,
+          "val_loss": 0.22531,
+          "val_acc": 0.90255,
+          "epoch_time_sec": 4.69
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.13234,
+          "train_acc": 0.95163,
+          "val_loss": 0.31283,
+          "val_acc": 0.89042,
+          "epoch_time_sec": 4.83
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.11478,
+          "train_acc": 0.95746,
+          "val_loss": 0.26297,
+          "val_acc": 0.91635,
+          "epoch_time_sec": 4.39
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.12056,
+          "train_acc": 0.95576,
+          "val_loss": 0.51339,
+          "val_acc": 0.86261,
+          "epoch_time_sec": 4.38
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.23154,
+          "train_acc": 0.91681,
+          "val_loss": 0.36532,
+          "val_acc": 0.85634,
+          "epoch_time_sec": 4.3
+        }
+      ],
+      "best_epoch": 2,
+      "best_val_acc": 0.92555,
+      "best_val_loss": 0.19044,
+      "total_train_time_sec": 36.01,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_raw_lr5e-4_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_raw_lr1e-3_h128_d0.3",
+        "architecture": "RNN",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 4005121
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.27558,
+          "train_acc": 0.89195,
+          "val_loss": 0.21073,
+          "val_acc": 0.91635,
+          "epoch_time_sec": 4.28
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.14929,
+          "train_acc": 0.94361,
+          "val_loss": 0.21072,
+          "val_acc": 0.9243,
+          "epoch_time_sec": 4.33
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.14107,
+          "train_acc": 0.95046,
+          "val_loss": 0.15217,
+          "val_acc": 0.93789,
+          "epoch_time_sec": 4.52
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.11601,
+          "train_acc": 0.9592,
+          "val_loss": 0.13093,
+          "val_acc": 0.95107,
+          "epoch_time_sec": 4.49
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.0909,
+          "train_acc": 0.96856,
+          "val_loss": 0.14258,
+          "val_acc": 0.9519,
+          "epoch_time_sec": 4.57
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.10238,
+          "train_acc": 0.96449,
+          "val_loss": 0.21588,
+          "val_acc": 0.93057,
+          "epoch_time_sec": 4.39
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.09384,
+          "train_acc": 0.96841,
+          "val_loss": 0.19246,
+          "val_acc": 0.93831,
+          "epoch_time_sec": 4.47
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.35511,
+          "train_acc": 0.85871,
+          "val_loss": 0.44103,
+          "val_acc": 0.84065,
+          "epoch_time_sec": 4.41
+        }
+      ],
+      "best_epoch": 5,
+      "best_val_acc": 0.9519,
+      "best_val_loss": 0.14258,
+      "total_train_time_sec": 35.81,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_raw_lr1e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_raw_lr2e-3_h128_d0.3",
+        "architecture": "RNN",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 4005121
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.26806,
+          "train_acc": 0.89745,
+          "val_loss": 0.19286,
+          "val_acc": 0.9266,
+          "epoch_time_sec": 4.67
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.2087,
+          "train_acc": 0.93493,
+          "val_loss": 0.24941,
+          "val_acc": 0.90694,
+          "epoch_time_sec": 4.39
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.74995,
+          "train_acc": 0.76454,
+          "val_loss": 1.00624,
+          "val_acc": 0.5435,
+          "epoch_time_sec": 4.6
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4933,
+          "train_acc": 0.7611,
+          "val_loss": 1.33223,
+          "val_acc": 0.5,
+          "epoch_time_sec": 4.32
+        },
+        {
+          "epoch": 5,
+          "train_loss": 1.44317,
+          "train_acc": 0.54335,
+          "val_loss": 0.64565,
+          "val_acc": 0.58469,
+          "epoch_time_sec": 4.36
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.64928,
+          "train_acc": 0.61951,
+          "val_loss": 0.85046,
+          "val_acc": 0.50857,
+          "epoch_time_sec": 4.33
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.73581,
+          "train_acc": 0.58131,
+          "val_loss": 0.68287,
+          "val_acc": 0.523,
+          "epoch_time_sec": 4.32
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.92909,
+          "train_acc": 0.50392,
+          "val_loss": 0.68982,
+          "val_acc": 0.50983,
+          "epoch_time_sec": 4.38
+        }
+      ],
+      "best_epoch": 1,
+      "best_val_acc": 0.9266,
+      "best_val_loss": 0.19286,
+      "total_train_time_sec": 35.56,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_raw_lr2e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_raw_lr1e-3_h256_d0.3",
+        "architecture": "RNN",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 256,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "rnn": 591872,
+        "classifier_head": 513,
+        "total_trainable": 4432385
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.31884,
+          "train_acc": 0.87373,
+          "val_loss": 0.26926,
+          "val_acc": 0.89251,
+          "epoch_time_sec": 7.01
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.23309,
+          "train_acc": 0.91387,
+          "val_loss": 0.2078,
+          "val_acc": 0.91886,
+          "epoch_time_sec": 6.94
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.16806,
+          "train_acc": 0.94113,
+          "val_loss": 0.14792,
+          "val_acc": 0.9427,
+          "epoch_time_sec": 6.89
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.13092,
+          "train_acc": 0.95444,
+          "val_loss": 0.17178,
+          "val_acc": 0.94333,
+          "epoch_time_sec": 6.9
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.12709,
+          "train_acc": 0.95573,
+          "val_loss": 0.13989,
+          "val_acc": 0.94877,
+          "epoch_time_sec": 6.94
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.21299,
+          "train_acc": 0.92895,
+          "val_loss": 0.29966,
+          "val_acc": 0.89921,
+          "epoch_time_sec": 6.84
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.17072,
+          "train_acc": 0.93748,
+          "val_loss": 0.33552,
+          "val_acc": 0.86324,
+          "epoch_time_sec": 6.91
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.41173,
+          "train_acc": 0.84217,
+          "val_loss": 0.27175,
+          "val_acc": 0.92367,
+          "epoch_time_sec": 6.88
+        }
+      ],
+      "best_epoch": 5,
+      "best_val_acc": 0.94877,
+      "best_val_loss": 0.13989,
+      "total_train_time_sec": 55.66,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_raw_lr1e-3_h256_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_raw_lr1e-3_h128_d0.5",
+        "architecture": "RNN",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.5,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 4005121
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.32935,
+          "train_acc": 0.86843,
+          "val_loss": 0.26635,
+          "val_acc": 0.922,
+          "epoch_time_sec": 4.5
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.2261,
+          "train_acc": 0.91546,
+          "val_loss": 0.33367,
+          "val_acc": 0.88561,
+          "epoch_time_sec": 4.44
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.17776,
+          "train_acc": 0.93535,
+          "val_loss": 0.5115,
+          "val_acc": 0.84504,
+          "epoch_time_sec": 4.28
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.15841,
+          "train_acc": 0.94481,
+          "val_loss": 0.39672,
+          "val_acc": 0.89042,
+          "epoch_time_sec": 4.28
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.12517,
+          "train_acc": 0.95558,
+          "val_loss": 0.55889,
+          "val_acc": 0.83417,
+          "epoch_time_sec": 4.28
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.11841,
+          "train_acc": 0.95728,
+          "val_loss": 0.6381,
+          "val_acc": 0.85655,
+          "epoch_time_sec": 4.27
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.09577,
+          "train_acc": 0.96566,
+          "val_loss": 0.84372,
+          "val_acc": 0.83271,
+          "epoch_time_sec": 4.31
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.09851,
+          "train_acc": 0.96545,
+          "val_loss": 0.36902,
+          "val_acc": 0.88289,
+          "epoch_time_sec": 4.33
+        }
+      ],
+      "best_epoch": 1,
+      "best_val_acc": 0.922,
+      "best_val_loss": 0.26635,
+      "total_train_time_sec": 34.87,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_raw_lr1e-3_h128_d0.5\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_pre_lr5e-4_h128_d0.3",
+        "architecture": "RNN",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 3806337
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.43671,
+          "train_acc": 0.79215,
+          "val_loss": 0.32609,
+          "val_acc": 0.86533,
+          "epoch_time_sec": 4.24
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.29963,
+          "train_acc": 0.87546,
+          "val_loss": 0.61522,
+          "val_acc": 0.77896,
+          "epoch_time_sec": 4.25
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.24079,
+          "train_acc": 0.9026,
+          "val_loss": 0.41924,
+          "val_acc": 0.85968,
+          "epoch_time_sec": 4.25
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.29089,
+          "train_acc": 0.88228,
+          "val_loss": 0.45903,
+          "val_acc": 0.82622,
+          "epoch_time_sec": 4.26
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.47766,
+          "train_acc": 0.76259,
+          "val_loss": 0.55305,
+          "val_acc": 0.71393,
+          "epoch_time_sec": 4.36
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.42402,
+          "train_acc": 0.82811,
+          "val_loss": 0.39404,
+          "val_acc": 0.8371,
+          "epoch_time_sec": 4.39
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.40796,
+          "train_acc": 0.83846,
+          "val_loss": 0.38143,
+          "val_acc": 0.83647,
+          "epoch_time_sec": 4.46
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.41878,
+          "train_acc": 0.83876,
+          "val_loss": 0.4415,
+          "val_acc": 0.82518,
+          "epoch_time_sec": 4.3
+        }
+      ],
+      "best_epoch": 1,
+      "best_val_acc": 0.86533,
+      "best_val_loss": 0.32609,
+      "total_train_time_sec": 34.66,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_pre_lr5e-4_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_pre_lr1e-3_h128_d0.3",
+        "architecture": "RNN",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 3806337
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.42283,
+          "train_acc": 0.80777,
+          "val_loss": 0.29539,
+          "val_acc": 0.87767,
+          "epoch_time_sec": 4.23
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.25551,
+          "train_acc": 0.8979,
+          "val_loss": 0.31584,
+          "val_acc": 0.89607,
+          "epoch_time_sec": 4.31
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.20937,
+          "train_acc": 0.91941,
+          "val_loss": 0.24663,
+          "val_acc": 0.91029,
+          "epoch_time_sec": 4.29
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.16861,
+          "train_acc": 0.93613,
+          "val_loss": 0.21961,
+          "val_acc": 0.92054,
+          "epoch_time_sec": 4.24
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.15903,
+          "train_acc": 0.94179,
+          "val_loss": 0.23111,
+          "val_acc": 0.92263,
+          "epoch_time_sec": 4.23
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.1358,
+          "train_acc": 0.95079,
+          "val_loss": 0.2745,
+          "val_acc": 0.92074,
+          "epoch_time_sec": 4.26
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.14346,
+          "train_acc": 0.94702,
+          "val_loss": 0.29833,
+          "val_acc": 0.89711,
+          "epoch_time_sec": 4.39
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.10348,
+          "train_acc": 0.963,
+          "val_loss": 0.20234,
+          "val_acc": 0.93455,
+          "epoch_time_sec": 4.27
+        }
+      ],
+      "best_epoch": 8,
+      "best_val_acc": 0.93455,
+      "best_val_loss": 0.20234,
+      "total_train_time_sec": 34.54,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_pre_lr1e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_pre_lr2e-3_h128_d0.3",
+        "architecture": "RNN",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 3806337
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.4314,
+          "train_acc": 0.80818,
+          "val_loss": 0.29451,
+          "val_acc": 0.87808,
+          "epoch_time_sec": 4.27
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.29782,
+          "train_acc": 0.8865,
+          "val_loss": 0.30332,
+          "val_acc": 0.87829,
+          "epoch_time_sec": 4.48
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.20588,
+          "train_acc": 0.92375,
+          "val_loss": 0.36457,
+          "val_acc": 0.87892,
+          "epoch_time_sec": 4.35
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.19656,
+          "train_acc": 0.93012,
+          "val_loss": 0.29567,
+          "val_acc": 0.89795,
+          "epoch_time_sec": 4.28
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.15166,
+          "train_acc": 0.94388,
+          "val_loss": 0.26247,
+          "val_acc": 0.90402,
+          "epoch_time_sec": 4.39
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.11063,
+          "train_acc": 0.96222,
+          "val_loss": 0.19207,
+          "val_acc": 0.92555,
+          "epoch_time_sec": 4.29
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.08732,
+          "train_acc": 0.96925,
+          "val_loss": 0.1934,
+          "val_acc": 0.92953,
+          "epoch_time_sec": 4.27
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.07231,
+          "train_acc": 0.97523,
+          "val_loss": 0.20126,
+          "val_acc": 0.93329,
+          "epoch_time_sec": 4.29
+        }
+      ],
+      "best_epoch": 8,
+      "best_val_acc": 0.93329,
+      "best_val_loss": 0.20126,
+      "total_train_time_sec": 35.05,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_pre_lr2e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_pre_lr1e-3_h256_d0.3",
+        "architecture": "RNN",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 256,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "rnn": 591872,
+        "classifier_head": 513,
+        "total_trainable": 4233601
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.45694,
+          "train_acc": 0.79122,
+          "val_loss": 0.32334,
+          "val_acc": 0.8693,
+          "epoch_time_sec": 6.96
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.33426,
+          "train_acc": 0.86116,
+          "val_loss": 0.28518,
+          "val_acc": 0.88206,
+          "epoch_time_sec": 6.87
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.71123,
+          "train_acc": 0.75766,
+          "val_loss": NaN,
+          "val_acc": 0.5,
+          "epoch_time_sec": 6.65
+        },
+        {
+          "epoch": 4,
+          "train_loss": NaN,
+          "train_acc": 0.5,
+          "val_loss": NaN,
+          "val_acc": 0.5,
+          "epoch_time_sec": 6.29
+        },
+        {
+          "epoch": 5,
+          "train_loss": NaN,
+          "train_acc": 0.5,
+          "val_loss": NaN,
+          "val_acc": 0.5,
+          "epoch_time_sec": 6.26
+        },
+        {
+          "epoch": 6,
+          "train_loss": NaN,
+          "train_acc": 0.5,
+          "val_loss": NaN,
+          "val_acc": 0.5,
+          "epoch_time_sec": 6.35
+        },
+        {
+          "epoch": 7,
+          "train_loss": NaN,
+          "train_acc": 0.5,
+          "val_loss": NaN,
+          "val_acc": 0.5,
+          "epoch_time_sec": 6.42
+        },
+        {
+          "epoch": 8,
+          "train_loss": NaN,
+          "train_acc": 0.5,
+          "val_loss": NaN,
+          "val_acc": 0.5,
+          "epoch_time_sec": 6.57
+        }
+      ],
+      "best_epoch": 2,
+      "best_val_acc": 0.88206,
+      "best_val_loss": 0.28518,
+      "total_train_time_sec": 52.63,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_pre_lr1e-3_h256_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "rnn_pre_lr1e-3_h128_d0.5",
+        "architecture": "RNN",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.5,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "rnn": 164864,
+        "classifier_head": 257,
+        "total_trainable": 3806337
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.49973,
+          "train_acc": 0.76568,
+          "val_loss": 0.45501,
+          "val_acc": 0.80259,
+          "epoch_time_sec": 4.43
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.31496,
+          "train_acc": 0.86978,
+          "val_loss": 0.30171,
+          "val_acc": 0.88854,
+          "epoch_time_sec": 4.37
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.27045,
+          "train_acc": 0.89234,
+          "val_loss": 0.34176,
+          "val_acc": 0.86993,
+          "epoch_time_sec": 4.35
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.24779,
+          "train_acc": 0.90299,
+          "val_loss": 0.45779,
+          "val_acc": 0.84881,
+          "epoch_time_sec": 4.43
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.25603,
+          "train_acc": 0.89835,
+          "val_loss": 0.74962,
+          "val_acc": 0.77373,
+          "epoch_time_sec": 4.31
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.19117,
+          "train_acc": 0.92976,
+          "val_loss": 1.56566,
+          "val_acc": 0.70661,
+          "epoch_time_sec": 4.37
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.2616,
+          "train_acc": 0.89886,
+          "val_loss": 0.23741,
+          "val_acc": 0.90987,
+          "epoch_time_sec": 4.43
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.17626,
+          "train_acc": 0.9338,
+          "val_loss": 0.1825,
+          "val_acc": 0.92911,
+          "epoch_time_sec": 4.37
+        }
+      ],
+      "best_epoch": 8,
+      "best_val_acc": 0.92911,
+      "best_val_loss": 0.1825,
+      "total_train_time_sec": 35.34,
+      "best_checkpoint": "checkpoints\\rnn\\rnn_pre_lr1e-3_h128_d0.5\\best.pt"
+    }
+  ]
+}

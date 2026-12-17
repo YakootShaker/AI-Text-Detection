@@ -1,0 +1,981 @@
+{
+  "architecture": "LSTM",
+  "seed": 42,
+  "selection_split": "validation",
+  "best_raw_run": "lstm_raw_lr2e-3_h256_d0.3",
+  "best_raw_checkpoint": "checkpoints\\lstm\\best_lstm_raw.pt",
+  "best_preprocessed_run": "lstm_pre_lr2e-3_h128_d0.5",
+  "best_preprocessed_checkpoint": "checkpoints\\lstm\\best_lstm_preprocessed.pt",
+  "runs": [
+    {
+      "config": {
+        "run_name": "lstm_raw_lr5e-4_h128_d0.3",
+        "architecture": "LSTM",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4499713
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.25671,
+          "train_acc": 0.90074,
+          "val_loss": 0.15486,
+          "val_acc": 0.93685,
+          "epoch_time_sec": 8.07
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.12067,
+          "train_acc": 0.95468,
+          "val_loss": 0.11195,
+          "val_acc": 0.9609,
+          "epoch_time_sec": 7.15
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.07583,
+          "train_acc": 0.97296,
+          "val_loss": 0.11672,
+          "val_acc": 0.9678,
+          "epoch_time_sec": 7.29
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.05705,
+          "train_acc": 0.9793,
+          "val_loss": 0.12087,
+          "val_acc": 0.96152,
+          "epoch_time_sec": 7.17
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.04498,
+          "train_acc": 0.98346,
+          "val_loss": 0.11708,
+          "val_acc": 0.96487,
+          "epoch_time_sec": 7.16
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.03459,
+          "train_acc": 0.98756,
+          "val_loss": 0.15136,
+          "val_acc": 0.96654,
+          "epoch_time_sec": 7.24
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.0292,
+          "train_acc": 0.98986,
+          "val_loss": 0.13671,
+          "val_acc": 0.96424,
+          "epoch_time_sec": 7.25
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.02111,
+          "train_acc": 0.99225,
+          "val_loss": 0.17558,
+          "val_acc": 0.96759,
+          "epoch_time_sec": 7.25
+        }
+      ],
+      "best_epoch": 3,
+      "best_val_acc": 0.9678,
+      "best_val_loss": 0.11672,
+      "total_train_time_sec": 58.87,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_raw_lr5e-4_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_raw_lr1e-3_h128_d0.3",
+        "architecture": "LSTM",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4499713
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.22638,
+          "train_acc": 0.91232,
+          "val_loss": 0.16409,
+          "val_acc": 0.93706,
+          "epoch_time_sec": 7.24
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.10255,
+          "train_acc": 0.9624,
+          "val_loss": 0.08029,
+          "val_acc": 0.96926,
+          "epoch_time_sec": 7.29
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.06512,
+          "train_acc": 0.97711,
+          "val_loss": 0.07103,
+          "val_acc": 0.97407,
+          "epoch_time_sec": 7.4
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.04209,
+          "train_acc": 0.98528,
+          "val_loss": 0.10595,
+          "val_acc": 0.9678,
+          "epoch_time_sec": 7.25
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.03659,
+          "train_acc": 0.98744,
+          "val_loss": 0.08877,
+          "val_acc": 0.96947,
+          "epoch_time_sec": 7.32
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.02159,
+          "train_acc": 0.99273,
+          "val_loss": 0.09249,
+          "val_acc": 0.97281,
+          "epoch_time_sec": 7.26
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.01885,
+          "train_acc": 0.9933,
+          "val_loss": 0.09232,
+          "val_acc": 0.97491,
+          "epoch_time_sec": 7.33
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01217,
+          "train_acc": 0.9959,
+          "val_loss": 0.0861,
+          "val_acc": 0.97846,
+          "epoch_time_sec": 7.33
+        }
+      ],
+      "best_epoch": 8,
+      "best_val_acc": 0.97846,
+      "best_val_loss": 0.0861,
+      "total_train_time_sec": 58.8,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_raw_lr1e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_raw_lr2e-3_h128_d0.3",
+        "architecture": "LSTM",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4499713
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.18742,
+          "train_acc": 0.92764,
+          "val_loss": 0.12237,
+          "val_acc": 0.95253,
+          "epoch_time_sec": 7.41
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.06529,
+          "train_acc": 0.97741,
+          "val_loss": 0.06376,
+          "val_acc": 0.97679,
+          "epoch_time_sec": 7.28
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0316,
+          "train_acc": 0.98824,
+          "val_loss": 0.06331,
+          "val_acc": 0.98097,
+          "epoch_time_sec": 7.4
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.0402,
+          "train_acc": 0.9877,
+          "val_loss": 0.05821,
+          "val_acc": 0.98223,
+          "epoch_time_sec": 7.38
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.01348,
+          "train_acc": 0.99527,
+          "val_loss": 0.10936,
+          "val_acc": 0.97031,
+          "epoch_time_sec": 7.4
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.00973,
+          "train_acc": 0.99683,
+          "val_loss": 0.08349,
+          "val_acc": 0.98264,
+          "epoch_time_sec": 7.38
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.00721,
+          "train_acc": 0.99746,
+          "val_loss": 0.08974,
+          "val_acc": 0.97532,
+          "epoch_time_sec": 7.39
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.00592,
+          "train_acc": 0.99785,
+          "val_loss": 0.07575,
+          "val_acc": 0.98223,
+          "epoch_time_sec": 7.42
+        }
+      ],
+      "best_epoch": 6,
+      "best_val_acc": 0.98264,
+      "best_val_loss": 0.08349,
+      "total_train_time_sec": 59.43,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_raw_lr2e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_raw_lr2e-3_h256_d0.3",
+        "architecture": "LSTM",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 256,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "lstm": 2367488,
+        "classifier_head": 513,
+        "total_trainable": 6208001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.18278,
+          "train_acc": 0.92749,
+          "val_loss": 0.15794,
+          "val_acc": 0.94124,
+          "epoch_time_sec": 23.93
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.0679,
+          "train_acc": 0.97625,
+          "val_loss": 0.05595,
+          "val_acc": 0.98055,
+          "epoch_time_sec": 23.46
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.03396,
+          "train_acc": 0.98788,
+          "val_loss": 0.05022,
+          "val_acc": 0.98327,
+          "epoch_time_sec": 23.59
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.01841,
+          "train_acc": 0.99414,
+          "val_loss": 0.07345,
+          "val_acc": 0.97762,
+          "epoch_time_sec": 23.51
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.01228,
+          "train_acc": 0.99566,
+          "val_loss": 0.12036,
+          "val_acc": 0.96842,
+          "epoch_time_sec": 23.28
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.00966,
+          "train_acc": 0.99689,
+          "val_loss": 0.05244,
+          "val_acc": 0.98536,
+          "epoch_time_sec": 23.36
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.00556,
+          "train_acc": 0.99821,
+          "val_loss": 0.18037,
+          "val_acc": 0.9655,
+          "epoch_time_sec": 23.25
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.00585,
+          "train_acc": 0.99794,
+          "val_loss": 0.09662,
+          "val_acc": 0.97679,
+          "epoch_time_sec": 23.32
+        }
+      ],
+      "best_epoch": 6,
+      "best_val_acc": 0.98536,
+      "best_val_loss": 0.05244,
+      "total_train_time_sec": 188.13,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_raw_lr2e-3_h256_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_raw_lr2e-3_h128_d0.5",
+        "architecture": "LSTM",
+        "variant": "raw",
+        "vocab_size": 30000,
+        "vocab_path": "vocabularies\\vocab_raw.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.5,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3840000,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4499713
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.22306,
+          "train_acc": 0.91271,
+          "val_loss": 0.15959,
+          "val_acc": 0.94145,
+          "epoch_time_sec": 7.4
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.09397,
+          "train_acc": 0.96593,
+          "val_loss": 0.11247,
+          "val_acc": 0.96173,
+          "epoch_time_sec": 7.36
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.05549,
+          "train_acc": 0.97933,
+          "val_loss": 0.08981,
+          "val_acc": 0.97093,
+          "epoch_time_sec": 7.36
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.0386,
+          "train_acc": 0.98699,
+          "val_loss": 0.11954,
+          "val_acc": 0.96048,
+          "epoch_time_sec": 7.49
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.02757,
+          "train_acc": 0.99034,
+          "val_loss": 0.24097,
+          "val_acc": 0.94124,
+          "epoch_time_sec": 7.61
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.02931,
+          "train_acc": 0.99037,
+          "val_loss": 0.1269,
+          "val_acc": 0.96759,
+          "epoch_time_sec": 7.42
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.01959,
+          "train_acc": 0.99366,
+          "val_loss": 0.13806,
+          "val_acc": 0.96989,
+          "epoch_time_sec": 7.34
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01371,
+          "train_acc": 0.99509,
+          "val_loss": 0.14382,
+          "val_acc": 0.96905,
+          "epoch_time_sec": 7.33
+        }
+      ],
+      "best_epoch": 3,
+      "best_val_acc": 0.97093,
+      "best_val_loss": 0.08981,
+      "total_train_time_sec": 59.63,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_raw_lr2e-3_h128_d0.5\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_pre_lr5e-4_h128_d0.3",
+        "architecture": "LSTM",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.0005,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4300929
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.36648,
+          "train_acc": 0.83367,
+          "val_loss": 0.26635,
+          "val_acc": 0.90067,
+          "epoch_time_sec": 7.63
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.19915,
+          "train_acc": 0.92126,
+          "val_loss": 0.22238,
+          "val_acc": 0.92221,
+          "epoch_time_sec": 7.44
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.15352,
+          "train_acc": 0.94176,
+          "val_loss": 0.19948,
+          "val_acc": 0.9312,
+          "epoch_time_sec": 7.25
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.12356,
+          "train_acc": 0.95318,
+          "val_loss": 0.23365,
+          "val_acc": 0.92493,
+          "epoch_time_sec": 7.28
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.10231,
+          "train_acc": 0.96087,
+          "val_loss": 0.24666,
+          "val_acc": 0.93078,
+          "epoch_time_sec": 7.28
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.08409,
+          "train_acc": 0.96829,
+          "val_loss": 0.22873,
+          "val_acc": 0.93643,
+          "epoch_time_sec": 7.25
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.07141,
+          "train_acc": 0.97385,
+          "val_loss": 0.24385,
+          "val_acc": 0.94103,
+          "epoch_time_sec": 7.38
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.06129,
+          "train_acc": 0.97795,
+          "val_loss": 0.27463,
+          "val_acc": 0.93852,
+          "epoch_time_sec": 7.33
+        }
+      ],
+      "best_epoch": 7,
+      "best_val_acc": 0.94103,
+      "best_val_loss": 0.24385,
+      "total_train_time_sec": 59.24,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_pre_lr5e-4_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_pre_lr1e-3_h128_d0.3",
+        "architecture": "LSTM",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4300929
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.32974,
+          "train_acc": 0.85635,
+          "val_loss": 0.25095,
+          "val_acc": 0.90611,
+          "epoch_time_sec": 7.24
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.18302,
+          "train_acc": 0.92928,
+          "val_loss": 0.18709,
+          "val_acc": 0.92806,
+          "epoch_time_sec": 7.31
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.13729,
+          "train_acc": 0.94696,
+          "val_loss": 0.1701,
+          "val_acc": 0.93915,
+          "epoch_time_sec": 7.26
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.10259,
+          "train_acc": 0.96135,
+          "val_loss": 0.16785,
+          "val_acc": 0.94082,
+          "epoch_time_sec": 7.26
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.08095,
+          "train_acc": 0.96934,
+          "val_loss": 0.1924,
+          "val_acc": 0.94542,
+          "epoch_time_sec": 7.34
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.06508,
+          "train_acc": 0.97604,
+          "val_loss": 0.19287,
+          "val_acc": 0.94709,
+          "epoch_time_sec": 7.34
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.05332,
+          "train_acc": 0.9802,
+          "val_loss": 0.21769,
+          "val_acc": 0.94605,
+          "epoch_time_sec": 7.68
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.04422,
+          "train_acc": 0.98423,
+          "val_loss": 0.24498,
+          "val_acc": 0.94312,
+          "epoch_time_sec": 7.29
+        }
+      ],
+      "best_epoch": 6,
+      "best_val_acc": 0.94709,
+      "best_val_loss": 0.19287,
+      "total_train_time_sec": 59.11,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_pre_lr1e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_pre_lr2e-3_h128_d0.3",
+        "architecture": "LSTM",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4300929
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.30582,
+          "train_acc": 0.86736,
+          "val_loss": 0.22419,
+          "val_acc": 0.91928,
+          "epoch_time_sec": 7.53
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.158,
+          "train_acc": 0.93897,
+          "val_loss": 0.16575,
+          "val_acc": 0.93455,
+          "epoch_time_sec": 8.29
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.10551,
+          "train_acc": 0.96063,
+          "val_loss": 0.17118,
+          "val_acc": 0.9427,
+          "epoch_time_sec": 7.86
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.075,
+          "train_acc": 0.97245,
+          "val_loss": 0.16224,
+          "val_acc": 0.94542,
+          "epoch_time_sec": 7.57
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.05741,
+          "train_acc": 0.97888,
+          "val_loss": 0.17764,
+          "val_acc": 0.94375,
+          "epoch_time_sec": 7.67
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.03949,
+          "train_acc": 0.98573,
+          "val_loss": 0.16871,
+          "val_acc": 0.94605,
+          "epoch_time_sec": 7.76
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.03462,
+          "train_acc": 0.98854,
+          "val_loss": 0.18476,
+          "val_acc": 0.94814,
+          "epoch_time_sec": 7.92
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.02519,
+          "train_acc": 0.99141,
+          "val_loss": 0.22265,
+          "val_acc": 0.94688,
+          "epoch_time_sec": 7.45
+        }
+      ],
+      "best_epoch": 7,
+      "best_val_acc": 0.94814,
+      "best_val_loss": 0.18476,
+      "total_train_time_sec": 62.46,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_pre_lr2e-3_h128_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_pre_lr2e-3_h256_d0.3",
+        "architecture": "LSTM",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 256,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "lstm": 2367488,
+        "classifier_head": 513,
+        "total_trainable": 6009217
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.29727,
+          "train_acc": 0.87361,
+          "val_loss": 0.22047,
+          "val_acc": 0.91405,
+          "epoch_time_sec": 25.02
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.15051,
+          "train_acc": 0.94277,
+          "val_loss": 0.14785,
+          "val_acc": 0.93831,
+          "epoch_time_sec": 26.2
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.10052,
+          "train_acc": 0.96246,
+          "val_loss": 0.16617,
+          "val_acc": 0.9404,
+          "epoch_time_sec": 25.21
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.06508,
+          "train_acc": 0.97544,
+          "val_loss": 0.16446,
+          "val_acc": 0.94605,
+          "epoch_time_sec": 24.41
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.04822,
+          "train_acc": 0.98169,
+          "val_loss": 0.18965,
+          "val_acc": 0.94521,
+          "epoch_time_sec": 24.43
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.03494,
+          "train_acc": 0.98756,
+          "val_loss": 0.18274,
+          "val_acc": 0.94793,
+          "epoch_time_sec": 24.02
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.02686,
+          "train_acc": 0.99097,
+          "val_loss": 0.2795,
+          "val_acc": 0.94166,
+          "epoch_time_sec": 23.98
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.01808,
+          "train_acc": 0.99348,
+          "val_loss": 0.22771,
+          "val_acc": 0.94898,
+          "epoch_time_sec": 25.1
+        }
+      ],
+      "best_epoch": 8,
+      "best_val_acc": 0.94898,
+      "best_val_loss": 0.22771,
+      "total_train_time_sec": 198.89,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_pre_lr2e-3_h256_d0.3\\best.pt"
+    },
+    {
+      "config": {
+        "run_name": "lstm_pre_lr2e-3_h128_d0.5",
+        "architecture": "LSTM",
+        "variant": "preprocessed",
+        "vocab_size": 28447,
+        "vocab_path": "vocabularies\\vocab_preprocessed.json",
+        "max_length": 256,
+        "embed_dim": 128,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "bidirectional": true,
+        "dropout": 0.5,
+        "lr": 0.002,
+        "batch_size": 128,
+        "epochs": 8,
+        "threshold": 0.5,
+        "seed": 42
+      },
+      "params": {
+        "embedding": 3641216,
+        "lstm": 659456,
+        "classifier_head": 257,
+        "total_trainable": 4300929
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.33219,
+          "train_acc": 0.85228,
+          "val_loss": 0.27882,
+          "val_acc": 0.91071,
+          "epoch_time_sec": 7.55
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.18907,
+          "train_acc": 0.92707,
+          "val_loss": 0.22036,
+          "val_acc": 0.92555,
+          "epoch_time_sec": 7.43
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.14207,
+          "train_acc": 0.9466,
+          "val_loss": 0.19978,
+          "val_acc": 0.93455,
+          "epoch_time_sec": 7.58
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.11214,
+          "train_acc": 0.95728,
+          "val_loss": 0.16334,
+          "val_acc": 0.94458,
+          "epoch_time_sec": 7.48
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.09094,
+          "train_acc": 0.96506,
+          "val_loss": 0.16379,
+          "val_acc": 0.94626,
+          "epoch_time_sec": 7.29
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.07215,
+          "train_acc": 0.97385,
+          "val_loss": 0.21028,
+          "val_acc": 0.94668,
+          "epoch_time_sec": 7.43
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.06427,
+          "train_acc": 0.97556,
+          "val_loss": 0.18759,
+          "val_acc": 0.94898,
+          "epoch_time_sec": 7.58
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.05517,
+          "train_acc": 0.97948,
+          "val_loss": 0.23794,
+          "val_acc": 0.94479,
+          "epoch_time_sec": 7.64
+        }
+      ],
+      "best_epoch": 7,
+      "best_val_acc": 0.94898,
+      "best_val_loss": 0.18759,
+      "total_train_time_sec": 60.39,
+      "best_checkpoint": "checkpoints\\lstm\\lstm_pre_lr2e-3_h128_d0.5\\best.pt"
+    }
+  ]
+}
