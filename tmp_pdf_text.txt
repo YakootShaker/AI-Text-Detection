@@ -1,0 +1,100 @@
+--- PAGE 1 ---\nAlexandria National
+University
+Deep Learning Final
+Project
+Due Data: 19/12/2026
+Team of 5-7
+All team members must be registered with the same TA and belong to the same
+department (IS Or DS)
+1. Problem statement
+Develop a reproducible binary classification system to detect AI-generated text. Compare RNN and LSTM models
+trained from scratch with pretrained BERT and RoBERTa, and investigate the effects of preprocessing and fine-
+tuning.
+2. Learning objectives
+
+Design and train recurrent neural networks and apply pretrained transformer encoders.
+
+Implement tokenization, padding, truncation and custom classification heads.
+
+Conduct controlled experiments on preprocessing and hyperparameters.
+
+Evaluate AI-generated text detection models and analyze prediction errors.
+3. Dataset and preparation
+DataSet: https://huggingface.co/datasets/Hello-SimpleAI/HC3
+
+Use the English HC3 dataset . Keep one nonempty human answer and one ChatGPT answer per eligible
+question. Label human text as 0 and AI text as 1. Inspect class counts and text lengths.
+
+Split by question into 70% training, 10% validation and 20% testing, stratified by source where feasible. Keep
+duplicate questions and answers in the same split. Fix the seed and save split IDs.
+
+Prepare two versions of each split: original text and preprocessed text. For the latter, remove punctuation and
+stop words, lowercase characters and lemmatize words using an NLP library such as NLTK.
+
+Build the recurrent-model vocabulary from training data only. Use each transformer’s pretrained tokenizer;
+apply padding, truncation and attention masks as appropriate.
+
+Keep the test set separate from training, hyperparameter selection and checkpoint selection.
+4. Model implementation
+
+RNN and LSTM (both mandatory): build separate classifiers from scratch using trainable embeddings, recurrent
+layers and a binary classification head. Explain their architectures.
+
+BERT and RoBERTa (both mandatory): use pretrained base encoders and the 768-dimensional first-token
+representation. Implement the classifier head: 768 →512 →256 →128 →64 →1.
+
+Use binary cross-entropy and Adam. For transformers, train the head with frozen encoder weights, then fine-
+tune selected encoder layers. Explain trainable layers.
+
+Use a sigmoid probability at inference. Save checkpoints after each epoch and select models using validation
+performance.
+\n--- PAGE 2 ---\nAlexandria National
+University
+Deep Learning Final
+Project
+Due Data: 19/12/2026
+Team of 5-7
+All team members must be registered with the same TA and belong to the same
+department (IS Or DS)
+5. Experimental requirements
+
+Train each of the four architectures on raw and preprocessed text
+
+For each transformer, compare frozen-encoder training and fine-tuning on at least one input variant.
+
+For each architecture, compare at least two learning rates and one additional hyperparameter (e.g., dropout,
+hidden size or batch size). Use validation data only.
+
+For BERT and RoBERTa, compare the required classifier head with at least one alternative configuration
+
+Keep data splits fixed. Record configurations, training/validation losses, accuracies and training time. Save a
+checkpoint after each epoch and select the best on validation data.
+
+Keep preprocessing consistent across all splits. Discuss the loss of writing-style cues, punctuation and
+contextual information.
+6. Evaluation and analysis
+Evaluate the best raw-text and preprocessed-text configurations of all four models on the untouched test set.
+Report accuracy, precision, recall, specificity, F1-score, inference time and confusion matrices. Use AI-generated
+text as the positive class and document the classification threshold.
+
+Plot training/validation curves and best validation accuracy versus learning rate.
+
+Compare RNN vs. LSTM, BERT vs. RoBERTa, recurrent vs. transformer models, preprocessing, fine-tuning and
+classifier heads.
+
+Analyze correct and incorrect predictions across topics and text lengths. Discuss false positives, false negatives
+and the limited generalization from HC3 to newer AI models.
+
+Implement a Python inference function that loads a saved model and matching vocabulary or tokenizer and
+returns the predicted class and AI probability. Predictions are not proof of authorship.
+7. Submission requirements
+
+Python notebooks for data preparation, model training, experiments, evaluation and inference.
+
+Saved model checkpoints or accessible links, vocabulary/tokenizer information, experiment logs and generated
+figures.
+
+A PDF technical report covering methodology, architectures, dataset, experiments, results, error analysis and
+limitations.
+
+Include dependencies and reproducible execution instructions.

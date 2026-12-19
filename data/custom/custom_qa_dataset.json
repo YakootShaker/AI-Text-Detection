@@ -1,0 +1,81 @@
+{
+  "description": "Custom real-world generalization dataset: 10 everyday questions answered by a human author and an AI model (20 samples total).",
+  "num_questions": 10,
+  "num_samples": 20,
+  "label_mapping": {
+    "0": "Human",
+    "1": "AI"
+  },
+  "items": [
+    {
+      "question_id": 1,
+      "topic": "Favorite meal",
+      "question": "What is your favorite meal to eat, and why do you like it?",
+      "human_answer": "my favorite meal is \"koshry\" its an egyption dish , it have mostly carbohydrates and its cheap and one of the most famous dishes in my country , i always eat it in my weekends.",
+      "ai_answer": "My favorite meal is grilled chicken with rice because it is delicious, healthy, and filling. I enjoy its taste, especially when it is well-seasoned. It also gives me energy and makes me feel satisfied."
+    },
+    {
+      "question_id": 2,
+      "topic": "Morning vs. night",
+      "question": "Do you prefer morning or night, and why?",
+      "human_answer": "night , its always quite and peacful , and ofcours sleeping in night is when i get some rest of all the work i had in my day .",
+      "ai_answer": "I prefer the night because it is usually quieter and more peaceful. I can relax, focus on my personal activities, and spend time doing things I enjoy. I also like the cool atmosphere at night."
+    },
+    {
+      "question_id": 3,
+      "topic": "Hobby / free time",
+      "question": "What is a hobby or activity you enjoy doing in your free time?",
+      "human_answer": "playing football ofcourse , every friday i go out with my friends to play football , it was always my favorite hobby  and sport of al time , and i like watshing it on tv aswell.",
+      "ai_answer": "One activity I enjoy in my free time is learning new things about technology and programming. I like exploring new tools, improving my skills, and working on small projects. It is both interesting and useful for my future career."
+    },
+    {
+      "question_id": 4,
+      "topic": "Drinking water",
+      "question": "Why is it important to drink enough water every day?",
+      "human_answer": "keeping yourself hydrated is always number 1 necessity for anyone , if you don't drink enough water in your day you will not feel well and maybe pass out in high energy tasks.",
+      "ai_answer": "Drinking enough water every day is important because it keeps our bodies hydrated and healthy. It helps regulate body temperature, supports digestion, and improves concentration. It also gives us the energy we need to stay active throughout the day."
+    },
+    {
+      "question_id": 5,
+      "topic": "Good friend",
+      "question": "What do you think makes a good friend?",
+      "human_answer": "honisty, clarity , and if you keeping forward meeting with them thats a sign of that they are good friend and you are comfortable being around them .",
+      "ai_answer": "A good friend is someone who is honest, supportive, and trustworthy. They listen to you, respect your opinions, and stand beside you during difficult times. I believe a good friendship should be based on trust and mutual respect."
+    },
+    {
+      "question_id": 6,
+      "topic": "Home vs. cinema",
+      "question": "Do you prefer watching movies at home or at the cinema, and why?",
+      "human_answer": "i prefer watching it at home if i will watch alone , but if its with my family or friend i would recommend cinema , its always a good experiance.",
+      "ai_answer": "I prefer watching movies at home because it is more comfortable and relaxing. I can choose what I want to watch without worrying about time or tickets. I also enjoy watching movies with my family or friends."
+    },
+    {
+      "question_id": 7,
+      "topic": "Place to visit",
+      "question": "What is one place you would love to visit someday, and why?",
+      "human_answer": "i would love to visit oman sometime , its an arabic country that have such a beautiful places and a lot of grean areas that i would love to see , also the people are very welcoming.",
+      "ai_answer": "I would love to visit Japan someday because I am interested in its culture, technology, and beautiful places. I would like to explore its modern cities, try traditional food, and experience its lifestyle. I think it would be an unforgettable experience."
+    },
+    {
+      "question_id": 8,
+      "topic": "Smartphones",
+      "question": "How do smartphones make daily life easier?",
+      "human_answer": "calling and checking on the one you love , interacting with the whole word while you are tens of km away from them , its just made the whole world a small village.",
+      "ai_answer": "Smartphones make daily life easier by helping us communicate, access information, and manage our daily tasks. We can use them for studying, working, shopping, and navigation. They save time and make many activities more convenient."
+    },
+    {
+      "question_id": 9,
+      "topic": "Relaxing after stress",
+      "question": "What is a good way to relax after a stressful day?",
+      "human_answer": "for me it would taking a cold shower then ordring my favourit foods and watching some tv series or movies to watch it while eating , and after it a deep sleap with no Interruptingز",
+      "ai_answer": "A good way to relax after a stressful day is to listen to music or watch something enjoyable. I also like taking some time away from work and studying. This helps me clear my mind and feel refreshed."
+    },
+    {
+      "question_id": 10,
+      "topic": "Summer vs. winter",
+      "question": "Do you prefer summer or winter, and why?",
+      "human_answer": "summer , if we are cold we can always wear more cloths but if we are hot even if took our whole cloths out we can still feel the heat , and i always liked rain and the winter vibes.",
+      "ai_answer": "I prefer winter because I enjoy the cold weather and the peaceful atmosphere. I find it more comfortable to sleep, study, and spend time outside when it is not too hot. I also enjoy wearing warm clothes and drinking hot beverages."
+    }
+  ]
+}
